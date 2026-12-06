@@ -45,9 +45,15 @@ changed_variables:
   - target_asset
 related_logs:
   - HIRO-2026-11-26
+  - HIRO-2026-12-02
 relation:
   - macro_context_continuation
   - strategy_contrast
+  - next_action
+  - same_position
+  - thesis_update
+  - trigger_update
+  - holding_history_update
 source_date: 2026-11-19
 trade_evidence: unconfirmed
 position_event: unknown
@@ -1183,6 +1189,29 @@ IPOの公募価格を投資家からの評価や需給の確認基準として�
 
 後日得られた結果によって本ログの当時点評価を書き換えない。
 
+
+## 後続観測：2026年12月2日
+
+本人は、11月19日に95.2ドルで購入した
+アンスロピックについて、
+11月24日に88ドルで追加購入したと説明した。
+
+累計投入資金は当初予定資金の約3分の2となった。
+
+その後、公募価格83ドルを割り込む局面を経験したが、
+VIXが40を超えなかったことを理由に
+ポジションを維持した。
+
+12月2日の発言では、
+200ドル近辺からの段階的利益確定と、
+83ドル再割れ時のポジション整理を
+検討する方針が提示された。
+
+詳細：HIRO-2026-12-02
+
+本追記は後日確認された情報であり、
+2026年11月19日時点の市場認識、
+中心仮説および当時点評価を変更するものではない。
 ---
 
 分析プロンプト：ひろお兄さん 投資行動分析ログ生成プロンプト Ver.1.2b
