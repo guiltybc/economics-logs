@@ -1207,6 +1207,17 @@ VIXが40を超えなかったことを理由に
 83ドル再割れ時のポジション整理を
 検討する方針が提示された。
 
+### 後日判明した投資行動
+
+- 対象：デジタルアーツ（2326）
+- event_date：2026-11-19
+- disclosure_date：2026-12-09
+- 取得価格：5,740円
+- trade_evidence：retrospective_self_report
+- relation：retrospective_disclosure
+
+詳細ログ：HIRO-2026-12-09
+
 詳細：HIRO-2026-12-02
 
 本追記は後日確認された情報であり、
