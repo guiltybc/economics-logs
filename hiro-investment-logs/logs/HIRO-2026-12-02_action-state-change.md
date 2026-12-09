@@ -2533,3 +2533,14 @@ source_dateおよびdisclosure_dateには、
 本追加観測によって、
 既存フジクラ編の当時点評価は変更しない。
 
+### 後日判明した投資行動
+
+- 対象：JBCCホールディングス（9889）
+- event_date：2026-12-01
+- disclosure_date：2026-12-09
+- 取得価格：約2,060円
+- trade_evidence：retrospective_self_report
+- relation：retrospective_disclosure
+
+詳細ログ：HIRO-2026-12-09
+
