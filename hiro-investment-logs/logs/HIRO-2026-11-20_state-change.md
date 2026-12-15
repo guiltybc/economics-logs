@@ -96,3 +96,24 @@ date_precision: "unknown"
 記録する。
 
 なお、実際の買い増し約定は未確認である。
+
+
+### 後日確認されたポジション情報
+
+2026年12月15日の本人発言により、95.2ドルでの初回購入後、88ドルで買い増していたことが確認された。
+
+買い増し実行日は不明。
+
+12月15日時点の平均取得単価は約91ドルで、継続保有を確認した。
+
+本人は約200ドルの目標株価を提示している。
+
+- relation: position_add
+- relation: holding_history_update
+- relation: retrospective_disclosure
+- disclosure_date: 2026-12-15
+- related_log: HIRO-2026-12-15
+
+本追記は後日確認された事実であり、初回購入時点の投資仮説および当時点評価を変更するものではない。
+
+
