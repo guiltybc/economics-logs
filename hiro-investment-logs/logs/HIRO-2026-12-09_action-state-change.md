@@ -1155,3 +1155,17 @@ frontmatterのaction_typeは、本人の継続保有に関する自己申告お�
 - 設計図抽出候補の確度変化の記録。
 - frontmatterと本文の整合性調整。
 - 当時点評価と後続観測の分離。
+
+### 後続の投資仮説の深化
+
+2026年12月15日、AIインフラ関連株への中長期的な弱気判断と、AIサービス企業への強気判断を維持した。
+
+新たに、AIインフラ投資の鈍化が計算資源の調達価格低下を通じてAIサービス企業の利益率改善につながるという、産業内部の利益移転仮説を具体化した。
+
+- relation: thesis_update
+- relation: theme_rotation
+- relation: macro_context_continuation
+- related_log: HIRO-2026-12-15
+
+株価指数への強気判断および積み立て投資方針に変更はない。
+
